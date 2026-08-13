@@ -1,0 +1,5 @@
+{
+  "name": "agent-alpha-vercel-origin-lab",
+  "version": "1.0.0",
+  "description": "Static site for Agent-Alpha origin discovery testing (Vercel edge, IP differs from Oracle)"
+}
